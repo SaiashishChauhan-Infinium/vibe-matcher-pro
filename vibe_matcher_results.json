@@ -1,0 +1,315 @@
+{
+  "metadata": {
+    "project": "Vibe Matcher Pro",
+    "version": "2.0",
+    "timestamp": "2025-11-10T17:47:48.912865",
+    "configuration": {
+      "embedding_model": "text-embedding-ada-002",
+      "embedding_dim": 1536,
+      "similarity_threshold": 0.3,
+      "top_k": 3,
+      "fallback_suggestions": [
+        "cozy comfortable",
+        "urban chic",
+        "boho festival",
+        "elegant professional"
+      ]
+    }
+  },
+  "analytics": {
+    "total_searches": 5,
+    "avg_latency_ms": 3.0264854431152344,
+    "p95_latency_ms": 4.218435287475586,
+    "avg_best_score": 0.6453264255012578,
+    "cache_hit_rate": 1.0
+  },
+  "test_results": [
+    {
+      "query": "energetic urban chic",
+      "matches": [
+        {
+          "rank": 1,
+          "product_id": "PROD002",
+          "name": "Urban Moto Jacket",
+          "category": "Outerwear",
+          "price": 249.99,
+          "vibes": [
+            "urban",
+            "edgy",
+            "energetic",
+            "chic",
+            "modern",
+            "rebellious"
+          ],
+          "similarity_score": 0.8711578790634048,
+          "final_score": 0.8808684092975536,
+          "popularity_score": 0.91,
+          "match_quality": "Excellent \u2b50\u2b50\u2b50",
+          "description_preview": "Premium black leather moto jacket with asymmetric zipper and silver hardware. Quilted shoulders add edgy dimension. Slee..."
+        },
+        {
+          "rank": 2,
+          "product_id": "PROD006",
+          "name": "Performance Tech Joggers",
+          "category": "Activewear",
+          "price": 68.0,
+          "vibes": [
+            "sporty",
+            "active",
+            "dynamic",
+            "energetic",
+            "athletic"
+          ],
+          "similarity_score": 0.6513094873707339,
+          "final_score": 0.7059821155280505,
+          "popularity_score": 0.87,
+          "match_quality": "Good \u2b50",
+          "description_preview": "Advanced moisture-wicking fabric with four-way stretch. Tapered athletic fit with zip pockets. Designed for dynamic move..."
+        },
+        {
+          "rank": 3,
+          "product_id": "PROD012",
+          "name": "Neon Athleisure Set",
+          "category": "Activewear",
+          "price": 98.0,
+          "vibes": [
+            "energetic",
+            "bold",
+            "sporty",
+            "modern",
+            "confident"
+          ],
+          "similarity_score": 0.4837531466794869,
+          "final_score": 0.5428148600096152,
+          "popularity_score": 0.72,
+          "match_quality": "Fair",
+          "description_preview": "Eye-catching neon lime sports bra and legging set. High-performance compression fabric with sculpting fit. Reflective de..."
+        }
+      ],
+      "fallback": false,
+      "latency_ms": 4.543066024780273,
+      "timestamp": "2025-11-10T17:47:45.677189",
+      "score_type": "hybrid",
+      "avg_similarity": 0.6687401710378752
+    },
+    {
+      "query": "cozy comfortable weekend lounging",
+      "matches": [
+        {
+          "rank": 1,
+          "product_id": "PROD003",
+          "name": "Cashmere Cloud Sweater",
+          "category": "Knitwear",
+          "price": 145.0,
+          "vibes": [
+            "cozy",
+            "minimalist",
+            "comfortable",
+            "warm",
+            "luxurious"
+          ],
+          "similarity_score": 0.733685698841426,
+          "final_score": 0.7702642741310695,
+          "popularity_score": 0.88,
+          "match_quality": "Very Good \u2b50\u2b50",
+          "description_preview": "Ultra-soft cashmere blend sweater in warm cream. Oversized fit with dropped shoulders for ultimate comfort. Minimalist r..."
+        },
+        {
+          "rank": 2,
+          "product_id": "PROD009",
+          "name": "Grunge Oversized Flannel",
+          "category": "Tops",
+          "price": 52.0,
+          "vibes": [
+            "grunge",
+            "edgy",
+            "rebellious",
+            "alternative",
+            "nostalgic"
+          ],
+          "similarity_score": 0.4748521052701264,
+          "final_score": 0.5661390789525947,
+          "popularity_score": 0.84,
+          "match_quality": "Fair",
+          "description_preview": "Authentic 90s-inspired oversized flannel in charcoal and burgundy plaid. Lived-in softness with raw hem details. Alterna..."
+        },
+        {
+          "rank": 3,
+          "product_id": "PROD007",
+          "name": "French Lace Camisole",
+          "category": "Tops",
+          "price": 85.0,
+          "vibes": [
+            "romantic",
+            "feminine",
+            "delicate",
+            "dreamy",
+            "vintage"
+          ],
+          "similarity_score": 0.3821479452846572,
+          "final_score": 0.47661095896349287,
+          "popularity_score": 0.76,
+          "match_quality": "Fair",
+          "description_preview": "Delicate ivory French lace with scalloped edges. Feminine and romantic with adjustable silk straps. Dreamy vintage-inspi..."
+        }
+      ],
+      "fallback": false,
+      "latency_ms": 2.919912338256836,
+      "timestamp": "2025-11-10T17:47:45.680718",
+      "score_type": "hybrid",
+      "avg_similarity": 0.5302285831320699
+    },
+    {
+      "query": "elegant sophisticated professional workplace",
+      "matches": [
+        {
+          "rank": 1,
+          "product_id": "PROD011",
+          "name": "Artisan Leather Tote",
+          "category": "Accessories",
+          "price": 220.0,
+          "vibes": [
+            "professional",
+            "artisan",
+            "timeless",
+            "sophisticated",
+            "sustainable"
+          ],
+          "similarity_score": 0.7892303032158122,
+          "final_score": 0.7844227274118591,
+          "popularity_score": 0.77,
+          "match_quality": "Very Good \u2b50\u2b50",
+          "description_preview": "Hand-crafted vegetable-tanned leather tote with brass hardware. Rich cognac color develops beautiful patina over time. S..."
+        },
+        {
+          "rank": 2,
+          "product_id": "PROD005",
+          "name": "Silk Charmeuse Blouse",
+          "category": "Tops",
+          "price": 195.0,
+          "vibes": [
+            "elegant",
+            "sophisticated",
+            "professional",
+            "luxurious",
+            "polished"
+          ],
+          "similarity_score": 0.6627595381510303,
+          "final_score": 0.6795696536132727,
+          "popularity_score": 0.73,
+          "match_quality": "Good \u2b50",
+          "description_preview": "Luxurious champagne silk charmeuse with elegant draping. Sophisticated V-neckline and French cuffs. Designed for boardro..."
+        },
+        {
+          "rank": 3,
+          "product_id": "PROD008",
+          "name": "Minimalist Trench Coat",
+          "category": "Outerwear",
+          "price": 275.0,
+          "vibes": [
+            "minimalist",
+            "professional",
+            "timeless",
+            "sophisticated",
+            "architectural"
+          ],
+          "similarity_score": 0.5141347627246198,
+          "final_score": 0.5831010720434648,
+          "popularity_score": 0.79,
+          "match_quality": "Fair",
+          "description_preview": "Architectural clean-lined trench in stone beige. Modern minimalist design with no unnecessary details. Water-resistant t..."
+        }
+      ],
+      "fallback": false,
+      "latency_ms": 2.8162002563476562,
+      "timestamp": "2025-11-10T17:47:45.684095",
+      "score_type": "hybrid",
+      "avg_similarity": 0.6553748680304875
+    },
+    {
+      "query": "futuristic neon cyberpunk alien fashion",
+      "matches": [],
+      "fallback": true,
+      "fallback_message": "No strong matches found for 'futuristic neon cyberpunk alien fashion' (best score: 0.016). Try queries like: cozy comfortable, urban chic, boho festival",
+      "best_similarity": 0.01604154218844505,
+      "latency_ms": 2.2881031036376953,
+      "timestamp": "2025-11-10T17:47:45.686569",
+      "score_type": "hybrid"
+    },
+    {
+      "query": "warm soft hygge scandinavian",
+      "matches": [
+        {
+          "rank": 1,
+          "product_id": "PROD003",
+          "name": "Cashmere Cloud Sweater",
+          "category": "Knitwear",
+          "price": 145.0,
+          "vibes": [
+            "cozy",
+            "minimalist",
+            "comfortable",
+            "warm",
+            "luxurious"
+          ],
+          "similarity_score": 0.816516704197201,
+          "final_score": 0.816516704197201,
+          "popularity_score": 0.88,
+          "match_quality": "Excellent \u2b50\u2b50\u2b50",
+          "description_preview": "Ultra-soft cashmere blend sweater in warm cream. Oversized fit with dropped shoulders for ultimate comfort. Minimalist r..."
+        },
+        {
+          "rank": 2,
+          "product_id": "PROD009",
+          "name": "Grunge Oversized Flannel",
+          "category": "Tops",
+          "price": 52.0,
+          "vibes": [
+            "grunge",
+            "edgy",
+            "rebellious",
+            "alternative",
+            "nostalgic"
+          ],
+          "similarity_score": 0.6606620358277602,
+          "final_score": 0.6606620358277602,
+          "popularity_score": 0.84,
+          "match_quality": "Good \u2b50",
+          "description_preview": "Authentic 90s-inspired oversized flannel in charcoal and burgundy plaid. Lived-in softness with raw hem details. Alterna..."
+        },
+        {
+          "rank": 3,
+          "product_id": "PROD007",
+          "name": "French Lace Camisole",
+          "category": "Tops",
+          "price": 85.0,
+          "vibes": [
+            "romantic",
+            "feminine",
+            "delicate",
+            "dreamy",
+            "vintage"
+          ],
+          "similarity_score": 0.5664696208783451,
+          "final_score": 0.5664696208783451,
+          "popularity_score": 0.76,
+          "match_quality": "Fair",
+          "description_preview": "Delicate ivory French lace with scalloped edges. Feminine and romantic with adjustable silk straps. Dreamy vintage-inspi..."
+        }
+      ],
+      "fallback": false,
+      "latency_ms": 2.565145492553711,
+      "timestamp": "2025-11-10T17:47:45.689615",
+      "score_type": "semantic",
+      "avg_similarity": 0.6812161203011021
+    }
+  ],
+  "performance_summary": {
+    "total_queries": 5,
+    "avg_latency_ms": 3.0264854431152344,
+    "p95_latency_ms": 4.218435287475586,
+    "avg_similarity": 0.6338899356253836,
+    "good_match_rate": 0.3333333333333333,
+    "fallback_rate": 0.2
+  }
+}
