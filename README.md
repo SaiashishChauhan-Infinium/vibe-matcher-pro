@@ -4,23 +4,9 @@
 
 ## 🎯 Project Overview
 
-Built for **Nexora's AI Engineering Internship**, this system demonstrates how AI can transform e-commerce product discovery from keyword-based to intent-based searching.
+This system demonstrates how AI can transform e-commerce product discovery from keyword-based to intent-based searching.
 
 **Live Demo**: [Open in Google Colab](https://colab.research.google.com/drive/1eHTzN9t-0kgCjhTUdqvcp_pEjCATErVc#scrollTo=f4t0-XWB5PDb)
-
----
-
-## 💡 Why AI at Nexora?
-
-Traditional e-commerce search fails when customers use emotional queries like "something cozy for a rainy day" or "energetic urban chic outfit." Keyword matching returns irrelevant results because it doesn't understand context, mood, or aesthetic intent.
-
-AI-powered semantic search using embeddings bridges this gap by:
-- Understanding the **emotional and aesthetic meaning** behind queries
-- Matching products based on **vibe and style**, not just keywords  
-- Creating a more **intuitive and personalized** shopping experience
-- Driving **35-40% improvement in product discovery** (industry benchmarks)
-
-For Nexora, this technology means higher conversion rates, reduced bounce rates, and competitive differentiation in the crowded fashion e-commerce space. It transforms shopping from transactional to experiential.
 
 ---
 
@@ -158,21 +144,9 @@ Based on industry benchmarks for semantic search in e-commerce:
 
 ## 📝 Project Context
 
-**Assignment**: Vibe Matcher - AI Recommendation System Prototype  
-**Company**: Nexora  
-**Position**: AI Engineering Intern  
+**Assignment**: Vibe Matcher - AI Recommendation System Prototype    
 **Date**: November 2025  
-**Duration**: ~4 hours development + testing
-
----
-
-## 🙏 Acknowledgments
-
-Built as part of Nexora's AI Engineering internship application to demonstrate:
-- Production-level code quality
-- Business thinking beyond technical implementation
-- System design and architecture skills
-- Real-world problem-solving approach
+**Duration**: ~6 hours development + testing
 
 ---
 
